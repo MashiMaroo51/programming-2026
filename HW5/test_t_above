@@ -1,0 +1,4 @@
+Input Length (N),Input Readings,Expected Output,Observed Output,Status
+0 → 4,"8, 11, 9, 12","Reject 0; Mean: 10.0; Indices 2 (11.0), 4 (12.0); Count: 2","Invalid length rejected; Mean: 10.0000000; Indices 2, 4; Count: 2",PASSED
+1,5,Mean: 5.0; Count: 0,Mean: 5.0000000; Count: 0,PASSED
+3,"7, 7, 7",Mean: 7.0; Count: 0,Mean: 7.0000000; Count: 0,PASSED

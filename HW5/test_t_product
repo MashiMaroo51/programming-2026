@@ -1,0 +1,4 @@
+Dimensions (Rows×Cols),Expected Rows & Sums,Observed Output,Status
+"0 → 2, 3","Reject 0; Row 1: 1 2 3 (Sum 6), Row 2: 2 4 6 (Sum 12)","Invalid input rejected; Row 1 Sum = 6, Row 2 Sum = 12",PASSED
+"1, 1",Row 1: 1 (Sum 1),Row 1: 1 | Sum = 1,PASSED
+"3, 2","Row 1: 1 2 (Sum 3), Row 2: 2 4 (Sum 6), Row 3: 3 6 (Sum 9)","Row 1 Sum = 3, Row 2 Sum = 6, Row 3 Sum = 9",PASSED
